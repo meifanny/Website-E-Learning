@@ -1,0 +1,492 @@
+*{margin: 0; padding: 0;}
+
+
+
+/* NAVBAR*/
+nav a {
+    margin: 0px 10px;
+    font-weight: 500;
+}
+
+.collapse .navbar-nav .nav-item .nav-link:hover,
+.collapse .navbar-nav .nav-item .nav-link.active {
+    color: #06BBCC;
+    font-weight: 500;
+}
+
+
+nav .btn {
+    background-color:#06BBCC;
+}
+
+
+/* CAROUSEL */
+.carousel-item {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    filter :brightness(0.5);
+    object-fit: cover;
+}
+
+
+.tulisan {
+    position: absolute;
+    top: 30%;
+    left: 15%;
+    right: 30%;
+}
+
+.tulisan h3 {
+    color: #06BBCC;
+    font-weight: 600;
+}
+
+.tulisan h1 {
+    color: white;
+    font-weight: 800;
+}
+
+.tulisan h4 {
+    color: white;
+}
+
+.tulisan .d-grid .btn {
+    background-color: #06BBCC;
+    padding: 20px 40px;
+}
+
+
+/* 4 KOLOM */
+.kolom4 {
+    margin-top: 80px;
+    background-color: white;
+    justify-content: center;
+}
+
+.kolom4 .col-sm-4 {
+    background-color: #F0FBFC;
+    padding: 40px 10px;
+    margin: 15px 15px 15px 12px;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+}
+
+.kolom4 .col-sm-4 i {
+    font-size: 40px;
+    color: #06BBCC;
+    margin-bottom: 20px;
+}
+
+.kolom4 .col-sm-4 p {
+    color: grey;
+}
+
+.item:hover {
+    margin-top: -10px;
+    transition: 0.5s;
+    background-color: #06BBCC;
+}
+
+.item:hover i, 
+.item:hover h5,
+.item:hover p {
+    color: white;
+}
+
+
+/* ABOUT US / PROFILE */
+.profile {
+    margin-top: 60px;
+}
+
+.profile img {
+    max-width: 100%;
+}
+
+.profile .col-sm-12 {
+    padding-top: 30px;
+}
+
+.profile h3 {
+    color: #06BBCC;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.profile a {
+    padding: 15px 40px;
+    background-color: #06BBCC;
+}
+
+
+
+/* COURSES CATEGORIES */
+.corcategories {
+    margin-top: 80px;
+}
+
+.corcategories h6 {
+    color: #06BBCC;
+    text-align: center;
+}
+
+.corcategories h1 {
+    text-align: center;
+}
+
+.corcategories .row .col-lg-12, .col-lg-5 {
+    margin-top: 70px;
+}
+
+.corcategories .row .col-lg-12, .col-lg-6, .col-lg-5 {
+    position: relative;
+}
+
+.text-block1 , .text-block2, .text-block3, .text-block4 {
+    text-align: center;
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    background-color:#F0FBFC;
+    color: black;
+    padding: 5px 20px;
+}
+
+
+
+/* POPULAR COURSES */
+.popcourses {
+    margin-top: 80px;
+    max-width: 100%;
+}
+
+.popcourses h6 {
+    color: #06BBCC;
+    text-align: center;
+}
+
+.popcourses h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    position: relative;
+    background-color: #F0FBFC;
+    max-width: 100%;
+}
+
+.card .dua-button {
+    position: absolute;
+    top: 40%;
+    left: 20%;
+}
+
+.card .dua-button a {
+    background-color: #06BBCC;
+    color: white;
+    font-size: 15px;
+    padding: 5px 20px;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-body p {
+    font-weight: 600;
+    font-size: large;
+}
+
+.card-body i {
+    color: #06BBCC;
+    margin-bottom: 20px;
+}
+
+.footer-card i {
+    color: #06BBCC;
+}
+
+
+
+/* INSTRUCTORS */
+.instructors {
+    margin-top: 80px;
+    align-items: center;
+}
+
+.instructors h6 {
+    color: #06BBCC;
+    text-align: center;
+}
+
+.instructors h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.instructors .instructors1, .instructors2, 
+.instructors3, .instructors4 {
+    position: relative;
+    background-color: #F0FBFC;
+    justify-content: center;
+}
+
+.nama {
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+.sosial {
+    background-color: #F0FBFC;
+    position: absolute;
+    bottom: 25%;
+    left: 20%;
+    padding: 10px;
+    width: 180px;
+}
+
+.sosial i {
+    padding: 7px;
+    background-color: #06BBCC;
+    color: white;
+}
+
+
+
+
+/* CLASS TESTIMONIAL */
+.testi {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.testi .judul {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.testi .judul h6 {
+    color: #06BBCC;
+}
+
+.testi .client-item img {
+    width: 100px;
+    height: 130px;
+    border-radius: 100%;
+    padding: 5px;
+    outline: 1px solid grey;
+    margin-bottom: 50px;
+}
+
+.testi-text {
+    background-color: #06BBCC;
+    color: white;
+    padding: 30px;
+}
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #181D38;
+    color: white;
+    padding: 0 50px;
+    margin-top: 100px;
+}
+
+.footer-atas {
+    padding-bottom: 80px;
+    border-bottom: 1px solid rgba(256, 256, 256, .1);
+}
+
+/* FOOTER-ATAS QUICK LINK */
+.footer-atas .btn-link {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.footer-atas .btn-link:hover {
+    letter-spacing: 1px;
+}
+
+/* FOOTER ATAS CONTACT */
+.footer-atas .btn-social {
+    border-radius: 50px;
+    margin-right: 10px;
+    width: 35px;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+}
+
+.footer-atas .btn-social:hover {
+    color: #06BBCC;
+}
+
+
+/* FOOTER ATAS GALLERY */
+.footer-atas .gall h4 {
+    margin-bottom: 35px;
+}
+
+.footer-atas .gall img {
+    background-color: white;
+    padding: 4px;
+}
+
+
+/* FOOTER ATAS NEWSLETTER */
+.footer-atas .news h4 {
+    margin-bottom: 30px;
+}
+.footer-atas .news .form {
+    position: relative;
+}
+
+.footer-atas .news .form-control {
+    border-radius: 0;
+    padding: 20px;
+}
+
+.footer-atas .news .btn {
+    padding: 12px 18px;
+    border-radius: 0;
+    background-color: #06BBCC;
+    color: white;
+    font-weight: 500;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+
+
+/* FOOTER BAWAH */
+.footer-bawah {
+    padding: 50px 0;
+}
+
+
+.footer-bawah a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.footer-menu {
+    display: flex;
+    justify-content: flex-end;
+}
+.footer-menu a {
+    justify-content: end;
+    margin-right: 10px;
+    border-right: 1px solid rgba(256, 256, 256, .1);
+    padding-right: 14px;
+}
+
+
+
+
+/* 404 */
+/* HEADER */
+
+.page-header {
+    padding: 100px 0;
+    background-image:url(images/carousel2.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.page-header h1 {
+    color: white;
+    font-size: xxx-large;
+    font-weight: 900;
+}
+
+.page-header .breadcrumb {
+    justify-content: center;
+    
+}
+
+.breadcrumb li, 
+.breadcrumb a{
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.con404 {
+    text-align: center;
+    margin: 50px 50px 120px 50px;
+    line-height: 50px;
+    
+}
+
+.con404 .btn {
+    background-color: #06BBCC;
+    border-radius: 30px;
+    padding: 20px 60px;
+    font-weight: 600;
+}
+
+
+/* CONTACT HTML */
+.contact {
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact h6 {
+    color: #06BBCC;
+    text-align: center;
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact a {
+    color: #06BBCC;
+    text-decoration: none;
+}
+
+.contact .d-flex {
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact i {
+    color: white;
+    background-color: #06BBCC;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 8px;
+    margin-right: 15px;
+    padding-top: 13px;
+    text-align: center;
+}
+
+.contact .tulisann h6 {
+    text-align: left;
+}
+
+.contact .btn {
+    width: 100%;
+    background-color: #06BBCC;
+    padding: 20px;
+}
